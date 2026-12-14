@@ -12,6 +12,9 @@ submission/
   assignment_2/
     README.md
     *.py
+    assignment_3/
+    README.md
+    *.py
 ```
 
 For compatibility, the existing Assignment 1 files remain directly inside `submission/`. New assignments should use the numbered-folder layout above. From the repository root, add the new folder, commit it, and push with:
